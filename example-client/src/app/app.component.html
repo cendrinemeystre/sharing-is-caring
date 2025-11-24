@@ -1,0 +1,31 @@
+<div>
+  <table>
+    <thead>
+      <tr>
+        <th>Message</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let helloWorld of helloWorldDtos">
+        <td>{{ helloWorld.message }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<br />
+<div>
+  <form [formGroup]="helloWorldForm" (ngSubmit)="handleSubmit()">
+    <label
+      >Message
+      <input
+        type="text"
+        class="form-control"
+        [formControlName]="'message'"
+        id="message"
+        maxlength="255"
+        name="message"
+        aria-label="Message" />
+    </label>
+    <button type="submit">Erstellen</button>
+  </form>
+</div>

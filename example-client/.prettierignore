@@ -1,0 +1,8 @@
+target/
+dist/
+node-modules/
+src/app/openapi
+src/app/core
+.angular/cache
+package-lock.json
+.husky
